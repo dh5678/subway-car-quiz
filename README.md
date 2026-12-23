@@ -2,6 +2,20 @@
 
 지하철 칸의 QR을 찍고 내릴 역까지 짧은 퀴즈를 풀면, 내 점수가 우리 칸 점수로 쌓이는 모바일 웹 시제품입니다. 내릴 역 바로 전에 오늘 맞힌 내역과 기여율을 보여 주며 스스로 끝납니다.
 
+## 지하철 칸에 QR을 붙인 모습
+
+승객은 역 안내 화면 옆에 붙은 QR을 휴대폰으로 찍어 바로 시작합니다.
+
+![2호선 열차의 역 안내 화면 오른쪽에 QR 스티커가 붙은 전체 장면](docs/images/9-qr-in-train.jpg)
+
+![QR 스티커를 가까이에서 본 장면](docs/images/10-qr-closeup.jpg)
+
+> 실제로 부착한 것이 아니라 사진에 QR을 합성한 예시 이미지입니다. 서울교통공사와 제휴하거나 승인을 받은 것이 아닙니다. 화면에서 QR이 잘 찍히지 않으면 이미지를 눌러 크게 열거나 [QR에 담긴 주소](https://m.site.naver.com/2nBss)를 눌러 주세요.
+>
+> 바탕 사진: [Seoul Metro Line 2 train interior above door display](https://commons.wikimedia.org/wiki/File:Seoul_Metro_Line_2_train_interior_above_door_display_13_Jan_2024.jpg), R151trains, CC0
+
+## 시제품 화면
+
 | 시작 | 차내 홈 | 퀴즈 | AI 맞춤 문제 | 도착 마무리 |
 | --- | --- | --- | --- | --- |
 | ![역을 고르는 시작 화면](docs/images/1-start.png) | ![순위와 게임 목록이 있는 차내 홈](docs/images/2-home.png) | ![정답과 해설이 나온 퀴즈 화면](docs/images/3-quiz.png) | ![관심사를 적는 화면](docs/images/4-ai.png) | ![도착 마무리 화면](docs/images/5-arrival.png) |
@@ -56,7 +70,7 @@ song.mp3             배경 노래
 Pretendard.woff2     본문 글꼴
 Galmuri11.woff2      전광판 글꼴
 docs/PRD.md          기획 문서
-docs/images/         화면 이미지
+docs/images/         화면과 QR 예시 이미지
 licenses/            글꼴 라이선스
 ```
 

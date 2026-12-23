@@ -65,6 +65,18 @@
 >
 > 수고하셨어요! 안전하게 내리세요.
 
+### 칸에 QR을 붙인 모습
+
+QR은 승객이 역을 확인하려고 자주 보는 역 안내 화면 옆에 붙인다. 아래는 2호선 열차 사진에 QR을 합성한 예시이며, 실제로 부착한 것이 아니다.
+
+![2호선 열차의 역 안내 화면 오른쪽에 QR을 붙인 합성 예시](images/9-qr-in-train.jpg)
+
+역 안내 화면 오른쪽에 QR을 붙인 모습 (합성 예시)
+
+![QR 스티커를 가까이에서 본 합성 예시](images/10-qr-closeup.jpg)
+
+가까이에서 본 QR (합성 예시). 바탕 사진: [Wikimedia Commons, R151trains, CC0](https://commons.wikimedia.org/wiki/File:Seoul_Metro_Line_2_train_interior_above_door_display_13_Jan_2024.jpg)
+
 ## 시제품 화면
 
 QR로 접속한 뒤부터 하차까지의 모든 단계를 [모바일 웹 시제품](../index.html)에서 직접 눌러 볼 수 있다.
